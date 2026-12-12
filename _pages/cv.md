@@ -19,9 +19,9 @@ AI-infused qualitative methods; accountable and auditable analysis pipelines; tr
 
 Education
 ======
-* **Ph.D. in Engineering Education**, Virginia Tech, GPA: 3.95/4.00 (May 2027, expected)
-  * PhD Candidate (advanced to candidacy Fall 2025)
-  * Dissertation (three manuscripts): [accountability by design in AI-infused qualitative research](/dissertation/) – transcription and ASR, refutable reflexivity, and decision models vs. prompt-engineered LLMs
+* **Ph.D. in Engineering Education**, Virginia Tech, GPA: 3.95/4.00 (June 2027, expected)
+  * PhD Candidate (advanced to candidacy Fall 2025; proposal defended December 10, 2026)
+  * Dissertation (three manuscripts): [accountability by design in AI-infused qualitative research](/dissertation/) – transcription and ASR, figurative language in engineering instructors' descriptions of AI, and refutable reflexivity
   * Committee: Andrew Katz (Chair), David Knight, Nicole Pitterson, and Alexandra Werth
   * 2025 NSF GRFP Honorable Mention
   * 2025 Google PhD Fellowship Nominee
@@ -55,7 +55,7 @@ Journal Publications
   * **Mitchell Gerhardt**, Kylee Shiekh, Andrew Katz, and Benjamin E. Chaback
 
 * **The Problem With Prompting: Using Decision Models for Traceable and Justifiable GenAI-Infused Qualitative Data Analysis** (In Preparation)
-  * *Organizational Research Methods*
+  * *International Journal of Qualitative Methods*
   * **Mitchell Gerhardt** and Andrew Katz
 
 * **What is Appropriate AI Use? Perceptions of Addictive AI Use Among STEM Graduate Student Coders** (In Preparation)
@@ -67,7 +67,7 @@ Journal Publications
   * *Education Sciences* - Special Issue: Is AI a Double-Edged Sword? Perspectives from Teachers and Students
   * Chloe Wright, **Mitchell Gerhardt**, H. Ronald Clements III, Maura Borrego, David Knight, Jessica Deters, and Andrew Katz
 
-* **Revisiting Transcription in the Age of AI: A Critical Review of Transcription in Qualitative Research** (In Preparation)
+* **Revisiting Transcription in the Age of AI: A Critical Review of Transcription in Qualitative Research** (Submitted)
   * *International Journal of Qualitative Methods* - Special Issue on Digital Transformation in Qualitative Research
   * **Mitchell Gerhardt**, Alexandra Werth, and Soyeon Kim
 
@@ -93,7 +93,7 @@ Peer-Reviewed Conference Publications
   * *Symposium on Educational Advances in Artificial Intelligence (EAAI-27)*
   * **Mitchell Gerhardt**, Sara Hooshangi, Sanmay Das, and Andrew Katz
 
-* **WIP: The Challenge of Any Technology? Intergenerational Sense-Making About GenAI Systems in Engineering Education** (Submitted)
+* **The Challenge of Any Technology? AI-Related Intergenerational Tensions in Engineering Education** (Submitted)
   * *2027 ASEE Annual Conference & Exposition* - Toronto, ON, Canada
   * **Mitchell Gerhardt**, Kylee Shiekh, Benjamin E. Chaback, and Andrew Katz
 

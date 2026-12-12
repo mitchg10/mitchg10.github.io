@@ -5,8 +5,8 @@ collection: publications
 category: manuscripts
 permalink: /publication/2026-09-30-Problem-With-Prompting
 date: 2027-03-01
-venue: 'Organizational Research Methods'
-citation: 'Gerhardt, M., & Katz, A. (In Preparation). The Problem With Prompting: Using Decision Models for Traceable and Justifiable GenAI-Infused Qualitative Data Analysis. Organizational Research Methods.'
+venue: 'International Journal of Qualitative Methods'
+citation: 'Gerhardt, M., & Katz, A. (In Preparation). The Problem With Prompting: Using Decision Models for Traceable and Justifiable GenAI-Infused Qualitative Data Analysis. International Journal of Qualitative Methods.'
 status: in-preparation
 # paperurl: 'TBD'
 masked_sections:

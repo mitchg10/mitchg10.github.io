@@ -240,6 +240,14 @@ nodes:
     projects:
       - "Collaboration with Dr. Jennifer Case on engineering curricular changes in response to AI"
 
+  - id: ubc
+    label: "University of British Columbia"
+    shortLabel: "UBC"
+    role: "International Collaboration · Canada"
+    type: international
+    projects:
+      - "Mentorship through the faculty job application process"
+
   # PERSONS — VT Engineering Education
   - id: andrew-katz
     label: "Dr. Andrew Katz"
@@ -393,6 +401,47 @@ nodes:
     type: person
     projects:
       - "Near-peer research mentor"
+
+  - id: alexandra-coso-strong
+    label: "Dr. Alexandra Coso Strong"
+    shortLabel: "Dr. Coso Strong"
+    role: "Director, Engineering Education Research Institute · Cornell"
+    type: person
+    projects:
+      - "Supervisor for a project studying AI-supported hackathons in engineering courses"
+
+  - id: steven-jackson
+    label: "Dr. Steven Jackson"
+    shortLabel: "Dr. Jackson"
+    role: "Vice Provost for Academic Innovation · Cornell"
+    type: person
+    projects:
+      - "Mentor"
+
+  - id: deepthi-suresh
+    label: "Dr. Deepthi Elizabeth Suresh"
+    shortLabel: "Dr. Suresh"
+    role: "Postdoctoral Researcher, Meinig School of Biomedical Engineering · Cornell"
+    type: person
+    projects:
+      - "Partner on a project studying an innovative use of AI in hackathons to help students learn engineering"
+
+  - id: timothy-fraser
+    label: "Dr. Timothy Fraser"
+    shortLabel: "Dr. Fraser"
+    role: "Asst. Teaching Prof., Systems Engineering · Cornell"
+    type: person
+    projects:
+      - "Partner on a project studying the AI-supported hackathons in Dr. Fraser's Systems Engineering course"
+      - "Sharing successful classroom integrations of AI"
+
+  - id: todd-fernandez
+    label: "Dr. Todd Fernandez"
+    shortLabel: "Dr. Fernandez"
+    role: "School of Biomedical Engineering · University of British Columbia"
+    type: person
+    projects:
+      - "Mentor for the faculty job application process"
 
   # PERSONS — External Collaborators
   - id: jessica-deters
@@ -588,6 +637,7 @@ links:
   - { source: mitch, target: cput }
   - { source: mitch, target: youngstown-state }
   - { source: mitch, target: mit }
+  - { source: mitch, target: ubc }
 
   # VT sub-graph
   - { source: ideeas-lab, target: vt }
@@ -625,6 +675,10 @@ links:
   - { source: campbell-mccolley, target: beears-group }
   - { source: cornell-dber-grads, target: cornell-cder }
   - { source: cornell-dber-postdocs, target: cornell-cder }
+  - { source: alexandra-coso-strong, target: cornell }
+  - { source: steven-jackson, target: cornell }
+  - { source: deepthi-suresh, target: cornell }
+  - { source: timothy-fraser, target: cornell }
 
   # External persons
   - { source: jessica-deters, target: unl }
@@ -646,3 +700,4 @@ links:
   - { source: ricardo-diogo, target: brazil }
   - { source: siqing-wei, target: youngstown-state }
   - { source: bob-berwick, target: mit }
+  - { source: todd-fernandez, target: ubc }
