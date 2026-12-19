@@ -66,13 +66,8 @@ It builds on a separate, submitted paper, [*Refutable Reflexivity: A Theoretical
 
 All models in the dissertation are open source and run locally, so participant data never leave institutional hardware. Together, the manuscripts offer researchers a way to show the work and judgment behind AI-infused claims, extending beyond research to ask whether students and researchers alike can still account for AI-produced artifacts.
 
-<!--
-TODO(Mitch): Slides. Supply the deck (file, format, talk title, date), then replace this block with:
-
 ## Slides
 
-PDF:  <object data="/files/dissertation-slides.pdf" type="application/pdf" width="100%" height="560">…fallback link…</object>
-      plus a visible "Download slides (PDF)" link.
-HTML: 16:9 responsive <iframe> to files/slides/dissertation/ plus an "Open full screen" link.
-Add a one-line caption with talk title and date.
--->
+[Proposal defense slides](https://mitchgerhardt.com/slides/proposal-defense/){:target="_blank" rel="noopener noreferrer"}<span class="screen-reader-text"> (opens in a new tab)</span> (December 10, 2026).
+
+*Note:* The deck is mostly animations with little text, since it was built to support a spoken talk, so it may be hard to follow on its own.

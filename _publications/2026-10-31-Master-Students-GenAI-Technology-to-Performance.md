@@ -1,15 +1,25 @@
 ---
-title: "Qualitatively Investigating Master's Students' GenAI Perceptions Using the Technology-to-Performance Model"
-author: "Chloe Wright, Mitchell Gerhardt, H. Ronald Clements III, Maura Borrego, David Knight, Jessica Deters, Andrew Katz"
+title: "Investigating Master's Students' GenAI Perceptions Using the Technology-to-Performance Chain"
+author: "Chloe S. Wright, Mitchell Gerhardt, H. Ronald Clements, Andrew Katz, Jessica R. Deters, David B. Knight, Maura Borrego"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-10-31-Master-Students-GenAI-Technology-to-Performance
-date: 2026-10-31
-venue: 'Education Sciences - Special Issue: Is AI a Double-Edged Sword? Perspectives from Teachers and Students'
-citation: 'Wright, C., Gerhardt, M., Clements III, H. R., Borrego, M., Knight, D., Deters, J., & Katz, A. (In Preparation). Qualitatively Investigating Master''s Students'' GenAI Perceptions Using the Technology-to-Performance Model. Education Sciences.'
-status: in-preparation
-# paperurl: 'TBD'
-# TODO(Mitch): add plain_language_summary and related summary fields (none provided).
+date: 2026-12-19
+venue: 'Education Sciences'
+citation: 'Wright, C. S., Gerhardt, M., Clements, H. R., Katz, A., Deters, J. R., Knight, D. B., & Borrego, M. (2026). Investigating Master''s Students'' GenAI Perceptions Using the Technology-to-Performance Chain. Education Sciences, 16(12), 2179.'
+paperurl: 'https://doi.org/10.3390/educsci16122179'
+plain_language_summary: "Generative AI (GenAI) tools such as ChatGPT are now common in universities, but we know little about how engineering master's students, many of whom are headed straight into industry, decide when and whether to use them. We interviewed 14 mechanical engineering master's students about their use of GenAI in coursework, job searching, and work, and found that most considered it helpful for writing computer code but were divided about using it for writing, and were most frustrated by its role in hiring, where it reduced their contact with actual people at the companies they applied to. Our central point is that students do not simply \"adopt\" or \"reject\" GenAI; they weigh it task by task, and universities should shape their policies and support accordingly."
+contribution_summary: "We extend the Technology-to-Performance Chain (TPC), a framework typically operationalized through surveys, by using it as a qualitative coding scheme for interviews with an understudied population, engineering master's students, thereby showing how individuals themselves interpret the framework's constructs (task-technology fit, affect, beliefs, habit, social norms, and facilitating conditions) and recasting GenAI adoption not as a monolithic decision but as a series of task-specific considerations spanning coursework, job searching, and industry work."
+research_questions:
+  - "How do engineering master's students' task technology fit perceptions, affect, beliefs, habits, social norms, and facilitating conditions shape their GenAI use for different tasks?"
+methods: "We recruited mechanical engineering master's students who were in or near their final semester and not planning to pursue a PhD through program directors at institutions on ASEE's list of the top 50 institutions awarding engineering master's degrees, ultimately interviewing 15 students across six research-intensive U.S. universities (nine at private northeastern institutions, five at public institutions in the Pacific Northwest, Mountain West, and South) and analyzing 14, since one participant did not discuss GenAI in a meaningful capacity. The semi-structured Zoom interviews, conducted between October and December 2025 and lasting 50 to 90 minutes, were part of a larger protocol in which GenAI questions arose as follow-ups; transcripts were professionally produced and pseudonymized. We analyzed them in three rounds: structural coding to isolate GenAI-related excerpts, deductive coding against the TPC constructs (reviewed by a second coder), and finer-grained coding of emotions using Pekrun and Linnenbrink-Garcia's taxonomy of valence, activation, and object focus."
+key_findings: "Coding and writing were the tasks students discussed most, and participants largely found GenAI useful for coding while holding mixed views about its use for writing; some likened it to a tutor, one reporting having \"learned more from AI than from any of my professors,\" while others insisted it \"can't be creative; it can't solve problems.\" Individual characteristics, including time away from school and limited prior coding experience, pushed students toward GenAI, whereas confidence in a task made them less likely to use it, and encouragement from instructors and industry, together with the belief that industry uses GenAI widely, reinforced use. Students' emotions were largely positive about their own use but negative about others', most sharply in job searching, where one described an interview with an AI agent as \"unsettling,\" \"weird,\" and \"inhumane\"; heavy users, including self-described early adopters, nonetheless voiced concern about their own reliance, and we illustrate the range of these orientations through three profiles: \"The Early Adopter,\" \"The Disillusioned Realist,\" and \"The Optimist.\""
+implications: "Because the answer to whether students use GenAI is, in effect, \"it depends,\" we argue that GenAI and academic misconduct policies should be grounded in specific tasks and in the actual use cases of the field, and that programs should develop GenAI skills deliberately through coursework and research rather than leaving students to learn them alone. Faculty can hold low-stakes conversations that model critical appraisal and \"human-in-the-loop\" use, programs can connect students with campus career centers for navigating GenAI in job searching, and both should anticipate the conflict that arises from students' distrust of their peers' GenAI use, since a culture of distrust toward scholarly outputs runs counter to academic knowledge production."
+tags:
+  - "Artificial Intelligence"
+  - "Engineering Education"
+  - "Graduate Education"
+  - "Qualitative Methodologies"
+  - "Workforce Development"
 ---
-
-Prepared for the [*Education Sciences* special issue](https://www.mdpi.com/journal/education/special_issues/H7UJ93SHSJ) (submission deadline: 31 October 2026).
+<!-- Use [Google Scholar](https://scholar.google.com/scholar?q=Investigating+Master%27s+Students%27+GenAI+Perceptions+Using+the+Technology-to-Performance+Chain){:target="_blank"} for full citation -->
